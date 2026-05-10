@@ -1,0 +1,3 @@
+keyboard | 2000
+mouse | 700
+Camera | 5000
